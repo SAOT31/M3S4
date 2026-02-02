@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "id": "1770006201740",
+      "name": "manzana",
+      "price": 50,
+      "description": "verde",
+      "createdAt": "2026-02-02T04:23:21.740Z"
+    }
+  ]
+}
